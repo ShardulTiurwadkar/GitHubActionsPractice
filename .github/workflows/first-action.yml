@@ -10,3 +10,7 @@ jobs:
         run: echo "Hello World"
       - name: Print goodbye
         run: echo "Good Bye"
+      - name: Print multiline greetings
+        run: |
+            echo "Hello"
+            echo "Hello there!"
